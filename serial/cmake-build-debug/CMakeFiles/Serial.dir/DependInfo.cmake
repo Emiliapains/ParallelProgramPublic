@@ -1,0 +1,36 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/CheckCells.c" "CMakeFiles/Serial.dir/functions/CheckCells.c.o" "gcc" "CMakeFiles/Serial.dir/functions/CheckCells.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/checkGrid.c" "CMakeFiles/Serial.dir/functions/checkGrid.c.o" "gcc" "CMakeFiles/Serial.dir/functions/checkGrid.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/decide_D_to_Empty.c" "CMakeFiles/Serial.dir/functions/decide_D_to_Empty.c.o" "gcc" "CMakeFiles/Serial.dir/functions/decide_D_to_Empty.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/decide_E_to_I.c" "CMakeFiles/Serial.dir/functions/decide_E_to_I.c.o" "gcc" "CMakeFiles/Serial.dir/functions/decide_E_to_I.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/decide_I_to_RorD.c" "CMakeFiles/Serial.dir/functions/decide_I_to_RorD.c.o" "gcc" "CMakeFiles/Serial.dir/functions/decide_I_to_RorD.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/decide_S_to_E.c" "CMakeFiles/Serial.dir/functions/decide_S_to_E.c.o" "gcc" "CMakeFiles/Serial.dir/functions/decide_S_to_E.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/emptyGrid.c" "CMakeFiles/Serial.dir/functions/emptyGrid.c.o" "gcc" "CMakeFiles/Serial.dir/functions/emptyGrid.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/fillGrid.c" "CMakeFiles/Serial.dir/functions/fillGrid.c.o" "gcc" "CMakeFiles/Serial.dir/functions/fillGrid.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/infectionChanceCalc.c" "CMakeFiles/Serial.dir/functions/infectionChanceCalc.c.o" "gcc" "CMakeFiles/Serial.dir/functions/infectionChanceCalc.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/printGrid.c" "CMakeFiles/Serial.dir/functions/printGrid.c.o" "gcc" "CMakeFiles/Serial.dir/functions/printGrid.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/saveCurrentState.c" "CMakeFiles/Serial.dir/functions/saveCurrentState.c.o" "gcc" "CMakeFiles/Serial.dir/functions/saveCurrentState.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/functions/saveSEIRD.c" "CMakeFiles/Serial.dir/functions/saveSEIRD.c.o" "gcc" "CMakeFiles/Serial.dir/functions/saveSEIRD.c.o.d"
+  "/home/emiliapains/Documents/GitHub/ParallelComputingProject/serial/infection.c" "CMakeFiles/Serial.dir/infection.c.o" "gcc" "CMakeFiles/Serial.dir/infection.c.o.d"
+  "" "Serial" "gcc" "CMakeFiles/Serial.dir/link.d"
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")
